@@ -127,7 +127,7 @@ OHE_COLS = [
 
 # --- Sidebar ---
 with st.sidebar:
-    st.markdown("## 💳 Loanwise AI")
+    st.markdown("## 💳 Fintrust AI")
     st.caption("Intelligent Credit Risk & Loan Eligibility Engine")
     st.divider()
 
